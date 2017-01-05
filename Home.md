@@ -16,6 +16,12 @@ Therefore,
 
 The usual lifetable has 1 year binning, thus we use (t = 1 year) in the above equation.
 
+We use the Neyman's chi-squared in the analysis, i.e.
+
+![equation-4](http://www.sciweavers.org/download/Tex2Img_1483629957.png)
+
+which relies on the statistical error.
+
 ![](https://github.com/fcpenha/Gompertz-Makehan-Fit/blob/master/plots/plot_pop.png)
 
 ![](https://github.com/fcpenha/Gompertz-Makehan-Fit/blob/master/plots/plot_contours_alpha_beta.png)
