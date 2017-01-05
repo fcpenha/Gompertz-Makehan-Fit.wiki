@@ -6,7 +6,7 @@ The probability of death after t years, for an individual at year x is given by
 
 The Gompertz-Makehan law provides a rate
 
-![equation](http://www.sciweavers.org/tex2img.php?eq=%5Cmu%5Cleft%28x%5Cright%29%20%3D%20%5Clambda%20%2B%20%5Calpha%20e%5E%7B%5Cbeta%20x%7D%20.&bc=White&fc=Black&im=png&fs=12&ff=arev&edit=0)
+![equation](http://www.sciweavers.org/tex2img.php?eq=%5Cmu%5Cleft%28x%5Cright%29%20%3D%20%20%5Clambda%20%2B%20%5Calpha%20e%5E%7B%5Cbeta%20x%7D.&bc=White&fc=Black&im=png&fs=12&ff=arev&edit=0)
 
 
 Therefore,
