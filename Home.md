@@ -1,7 +1,7 @@
 Welcome to the Gompertz-Makehan-Fit wiki!
 
 
-The probability of death after t years, for an individual at year x is given by
+The probability of death after t years, for an individual at age x is given by
 
 ![equation-1](http://www.sciweavers.org/download/Tex2Img_1483618056.png)
 
@@ -14,7 +14,7 @@ Therefore,
 
 ![equation-3](http://www.sciweavers.org/download/Tex2Img_1483618156.png)
 
-The usual lifetable has 1 year binning, thus we use t = 1 year in the above equation.
+The usual lifetable has 1 year binning, thus we use (t = 1 year) in the above equation.
 
 ![](https://github.com/fcpenha/Gompertz-Makehan-Fit/blob/master/plots/plot_pop.png)
 
