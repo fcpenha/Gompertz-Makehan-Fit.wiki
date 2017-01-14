@@ -19,7 +19,7 @@ The usual lifetable has 1 year binning, thus we use (t = 1 year) in the above eq
 
 We use the Neyman's chi-squared in the analysis, i.e.
 
-![equation-4](http://www.sciweavers.org/download/Tex2Img_1483629957.png)
+![equation-4](https://github.com/fcpenha/Gompertz-Makehan-Fit/blob/master/wiki_equations/Neyman_chi-squared.jpg)
 
 which relies on the statistical error of the observations.
 
