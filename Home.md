@@ -3,7 +3,7 @@ Welcome to the Gompertz-Makehan-Fit wiki!
 
 The probability of death after t years, for an individual at age x is given by
 
-![equation-1](http://www.sciweavers.org/download/Tex2Img_1483618056.png)
+![equation-1](https://github.com/fcpenha/Gompertz-Makehan-Fit/blob/master/wiki_equations/r.jpg)
 
 
 The Gompertz-Makehan law provides a rate
