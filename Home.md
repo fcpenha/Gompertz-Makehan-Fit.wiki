@@ -8,11 +8,12 @@ The probability of death after t years, for an individual at age x is given by
 
 The Gompertz-Makehan law provides a rate
 
-![equation-2](http://www.sciweavers.org/download/Tex2Img_1483617947.png)
+![equation-2](https://github.com/fcpenha/Gompertz-Makehan-Fit/blob/master/wiki_equations/Gompertz-Makehan-rate.jpg)
 
 Therefore,
 
-![equation-3](http://www.sciweavers.org/download/Tex2Img_1483618156.png)
+![equation-4](https://github.com/fcpenha/Gompertz-Makehan-Fit/blob/master/wiki_equations/Gompertz-Makehan-r.jpg)
+
 
 The usual lifetable has 1 year binning, thus we use (t = 1 year) in the above equation.
 
